@@ -6,7 +6,6 @@ We start with clean, expressive recordings from **Mozilla Common Voice** (around
 
 ## Links
 
-- **Colab notebook:** https://colab.research.google.com/drive/1ClMzhFeZ3JNaP2M9pxJhAxcmDjrqtUit?usp=sharing
 - **Dataset:** https://huggingface.co/datasets/gradient-queen/indian_language_voice
 
 ## Get Started (No Heavy Setup Needed!)
